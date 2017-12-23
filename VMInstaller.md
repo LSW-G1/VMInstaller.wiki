@@ -1,4 +1,4 @@
-**VMInstaller.sh** est un script permettant d'installer sur une **machine virtuelle VirtualBox** les éléments suivants :
+**[VMInstaller]([https://www.youtube.com/watch?v=8rURUOjpapE])** est un script permettant d'installer sur une **machine virtuelle VirtualBox** les éléments suivants :
 - Additions Invités VirtualBox
 - Serveur de base de données MariaDB, avec autorisation d'accès aux bases depuis tout les hosts
 - OpenSSH avec autorisation de connexion en root, avec mot de passe
