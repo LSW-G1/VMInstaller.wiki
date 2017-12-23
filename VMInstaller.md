@@ -7,8 +7,6 @@
 
 Lors de l'installation, le script demande de partager un dossier, qui sera immédiatement accessible via le serveur Web.
 
-[Voir le tutoriel vidéo](https://www.youtube.com/watch?v=8rURUOjpapE)
-
 # INFORMATION IMPORTANTE
 
 Votre Machine Virtuelle doit être configurée de sorte à accéder au réseau grâce à votre carte réseau **Accès par Pont** et non NAT !
@@ -16,6 +14,8 @@ Votre Machine Virtuelle doit être configurée de sorte à accéder au réseau g
 ![Accès par Pont](https://raw.githubusercontent.com/TiCubius/SIO/master/screenshots/VMInstaller%20-%20Pont.png)
 
 # INSTALLATION
+
+[Voir le tutoriel vidéo](https://www.youtube.com/watch?v=8rURUOjpapE)
 
 Dans votre Machine Virtuelle, exécutez les commandes suivantes:
 ```bash
