@@ -8,8 +8,8 @@ Lors de l'installation, le script demande de partager un dossier, qui sera immé
 
 [Voir le tutoriel vidéo](https://www.youtube.com/watch?v=8rURUOjpapE)
 
-`bash
+```bash
 wget https://[]
 chmod +x VMInstaller.sh
 ./VMInstaller.sh
-`
+```
