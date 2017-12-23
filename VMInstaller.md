@@ -9,8 +9,6 @@ Lors de l'installation, le script demande de partager un dossier, qui sera immé
 
 [Voir le tutoriel vidéo](https://www.youtube.com/watch?v=8rURUOjpapE)
 
-[![Voir le tutoriel](https://img.youtube.com/vi/8rURUOjpapE/0.jpg)](https://www.youtube.com/watch?v=8rURUOjpapE)
-
 # INSTALLATION
 ```bash
 wget https://[]
