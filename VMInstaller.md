@@ -9,11 +9,11 @@ Lors de l'installation, le script demande de partager un dossier, qui sera immé
 
 [Voir le tutoriel vidéo](https://www.youtube.com/watch?v=8rURUOjpapE)
 
-# INSTALLATION
+# INFORMATION IMPORTANTE
 
 Votre Machine Virtuelle doit être configurée de sorte à accéder au réseau grâce à votre carte réseau **Accès par Pont** et non NAT !
 
-
+# INSTALLATION
 
 Dans votre Machine Virtuelle, exécutez les commandes suivantes:
 ```bash
