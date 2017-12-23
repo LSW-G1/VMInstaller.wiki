@@ -11,7 +11,7 @@ Lors de l'installation, le script demande de partager un dossier, qui sera immé
 
 # INSTALLATION
 
-** Votre Machine Virtuelle DOIT être configurée de telle sorte à ce qu'elle accès le réseau par votre carte réseau (accès par pont) et non via un NAT ! **
+**Votre Machine Virtuelle DOIT être configurée de telle sorte à ce qu'elle accès le réseau par votre carte réseau (accès par pont) et non via un NAT !**
 
 ```bash
 apt install ca-certificates
