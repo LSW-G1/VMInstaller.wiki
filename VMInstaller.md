@@ -15,8 +15,6 @@ Votre Machine Virtuelle doit être configurée de sorte à accéder au réseau g
 
 # INSTALLATION
 
-[**Voir le tutoriel vidéo**](https://www.youtube.com/watch?v=8rURUOjpapE)
-
 Dans votre Machine Virtuelle, exécutez les commandes suivantes:
 ```bash
 apt install ca-certificates
@@ -24,3 +22,5 @@ wget https://raw.githubusercontent.com/TiCubius/SIO/master/VMInstaller.sh
 chmod +x VMInstaller.sh
 ./VMInstaller.sh
 ```
+
+[**Voir le tutoriel vidéo**](https://www.youtube.com/watch?v=8rURUOjpapE)
