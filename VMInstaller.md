@@ -1,3 +1,4 @@
+# DESCRIPTION
 **VMInstaller** est un script permettant d'installer sur une **machine virtuelle VirtualBox** les éléments suivants :
 - Additions Invités VirtualBox
 - Serveur de base de données MariaDB, avec autorisation d'accès aux bases depuis tout les hosts
@@ -8,6 +9,7 @@ Lors de l'installation, le script demande de partager un dossier, qui sera immé
 
 [Voir le tutoriel vidéo](https://www.youtube.com/watch?v=8rURUOjpapE)
 
+# INSTALLATION
 ```bash
 wget https://[]
 chmod +x VMInstaller.sh
