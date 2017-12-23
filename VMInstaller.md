@@ -11,7 +11,7 @@ Lors de l'installation, le script demande de partager un dossier, qui sera immé
 
 # INSTALLATION
 ```bash
-wget https://[]
+wget https://raw.githubusercontent.com/TiCubius/SIO/master/VMInstaller.sh
 chmod +x VMInstaller.sh
 ./VMInstaller.sh
 ```
