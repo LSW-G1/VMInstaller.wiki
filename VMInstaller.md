@@ -13,6 +13,9 @@ Lors de l'installation, le script demande de partager un dossier, qui sera immé
 
 Votre Machine Virtuelle doit être configurée de sorte à accéder au réseau grâce à votre carte réseau **Accès par Pont** et non NAT !
 
+![Bridged Network](https://raw.githubusercontent.com/TiCubius/SIO/master/screenshots/VMInstaller%20-%20Bridged.png)
+![Accès par Pont](https://raw.githubusercontent.com/TiCubius/SIO/master/screenshots/VMInstaller%20-%20Pont.png)
+
 # INSTALLATION
 
 Dans votre Machine Virtuelle, exécutez les commandes suivantes:
