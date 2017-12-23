@@ -15,7 +15,7 @@ Votre Machine Virtuelle doit être configurée de sorte à accéder au réseau g
 
 # INSTALLATION
 
-[Voir le tutoriel vidéo](https://www.youtube.com/watch?v=8rURUOjpapE)
+[**Voir le tutoriel vidéo**](https://www.youtube.com/watch?v=8rURUOjpapE)
 
 Dans votre Machine Virtuelle, exécutez les commandes suivantes:
 ```bash
