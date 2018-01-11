@@ -18,7 +18,7 @@ Votre Machine Virtuelle doit être configurée de sorte à accéder au réseau g
 Dans votre Machine Virtuelle, exécutez les commandes suivantes:
 ```bash
 apt install ca-certificates
-wget https://raw.githubusercontent.com/TiCubius/SIO/master/VMInstaller.sh
+wget https://raw.githubusercontent.com/LSW-G1/Scripts/master/VMInstaller.sh
 chmod +x VMInstaller.sh
 ./VMInstaller.sh
 ```
