@@ -18,8 +18,8 @@ Votre Machine Virtuelle doit être configurée de sorte à accéder au réseau g
 Dans votre Machine Virtuelle, exécutez les commandes suivantes:
 ```bash
 apt install ca-certificates git
-git clone https://github.com/LSW-G1/Scripts
-cd Scripts
+git clone https://github.com/LSW-G1/VMInstaller
+cd VMInstaller
 chmod +x VMInstaller.sh
 ./VMInstaller.sh
 ```
